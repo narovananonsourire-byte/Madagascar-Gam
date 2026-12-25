@@ -1,0 +1,25 @@
+CALL OF DUTY BLACK OPS MADAGASCAR — version 12
+
+LANCER : décompressez, puis ouvrez index.html dans Chrome (téléphone en paysage).
+Pour l'installer comme une application, hébergez le dossier en HTTPS comme avant.
+
+CAMPAGNE : 4 missions (Terre Rouge, Ombre des Baobabs, Nuit à Ankora, Tana assiégée).
+ZOMBIES  : votre mode d'origine (manches, coffres, marteaux, boss, multijoueur).
+
+ZOMBIES > choisir la carte : Tana (d'origine), Baobabs, Terre Rouge, Ankora, Analakely.
+Les 4 cartes de campagne sont en solo : manches, coffre (950 Ar), munitions (500 Ar).
+HÉLICOPTÈRE (toutes les cartes zombies) : ACTION pour monter, boutons ▲ / ▼ pour
+monter et descendre, joystick pour avancer, glisser à droite pour tourner,
+VUE pour changer de caméra,
+boutons ✈ (ou touches 1 à 5) pour un vol automatique vers un autre point, ACTION pour atterrir puis encore ACTION pour sortir.
+
+COMMANDES TACTILES : glisser à gauche = bouger, glisser à droite = regarder.
+CLAVIER : ZQSD/WASD, souris (gauche tirer, droit viser), Maj courir, Espace sauter,
+          C s'accroupir, R recharger, Q changer d'arme, G grenade, E action, P pause.
+
+Si le jeu rame : Options > Graphismes > BAS.
+
+CRÉDITS : Three.js (MIT), PeerJS (MIT), soldat 3D "Vanguard" (Mixamo/Adobe,
+pris dans les exemples Three.js, repeint pour ce jeu).
+"Call of Duty" et "Black Ops" sont des marques d'Activision : ce projet n'y est
+pas affilié. Changez le titre avant toute publication.
